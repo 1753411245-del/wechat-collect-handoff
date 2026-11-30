@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "source": "synthetic",
+    "note": "构造数据，非真实采集"
+  },
+  "messages": [
+    {
+      "group_id": "room_synthetic01@chatroom",
+      "message_id": 11,
+      "shard": "message_0.db",
+      "sort_seq": 1001,
+      "message_type": "文本",
+      "sender_id": "wxid_syn_member1",
+      "content": "示例：菌剂什么时候用比较好",
+      "timestamp": 1763700000
+    },
+    {
+      "group_id": "room_synthetic01@chatroom",
+      "message_id": 12,
+      "shard": "message_0.db",
+      "sort_seq": 1002,
+      "message_type": "图片",
+      "sender_id": "wxid_syn_member1",
+      "content": "[图片]",
+      "timestamp": 1763700060
+    },
+    {
+      "group_id": "room_synthetic02@chatroom",
+      "message_id": 21,
+      "shard": "message_0.db",
+      "sort_seq": 2001,
+      "message_type": "文本",
+      "sender_id": "wxid_syn_operator",
+      "content": "示例：本周活动方案已发群公告",
+      "timestamp": 1763700100
+    }
+  ]
+}

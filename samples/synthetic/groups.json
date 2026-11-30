@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "source": "synthetic",
+    "note": "构造数据，非真实采集，仅用于 tests/stub"
+  },
+  "groups": [
+    {
+      "group_id": "room_synthetic01@chatroom",
+      "group_name": "示例群A",
+      "member_count": 42,
+      "owner_id": "wxid_syn_owner"
+    },
+    {
+      "group_id": "room_synthetic02@chatroom",
+      "group_name": "示例群B",
+      "member_count": 18,
+      "owner_id": "wxid_syn_owner2"
+    }
+  ]
+}

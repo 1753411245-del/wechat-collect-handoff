@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "source": "real_desensitized",
+    "captured_at": "2026-11-21T22:18:10+08:00",
+    "tool": "src/wxa.py 落库表 chat_log",
+    "note": "机器人一次真实问答记录（原文已脱敏）"
+  },
+  "records": [
+    {
+      "chat_id": "wxid_f625635c",
+      "chat_name": "私聊-同事1",
+      "user_text": "多少钱",
+      "ai_text": "这个得看具体是啥，我问问老板再回你哈",
+      "handoff_flag": true,
+      "ts": 1795270690.6474397,
+      "ts_readable": "2026-11-21 22:18:10"
+    }
+  ]
+}

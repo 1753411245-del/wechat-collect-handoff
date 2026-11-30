@@ -1,0 +1,3 @@
+# 要采集的群 id（每行一个，# 开头为注释）
+# 群 id 形如 12345678@chatroom，用 collect_groups.py 导出后取 group_id
+# room_xxxxxxxx@chatroom

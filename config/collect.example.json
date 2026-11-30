@@ -1,0 +1,12 @@
+{
+  "comment": "采集器配置示例（不含任何真实密钥）",
+  "db_dir": null,
+  "account": null,
+  "groups_file": "config/groups.txt",
+  "output": "data/messages.jsonl",
+  "watermark": "data/watermark.json",
+  "limit_per_run": 200,
+  "first_run_limit": 50,
+  "retry": { "times": 3, "backoff_seconds": 1.0 },
+  "sleep_between_groups_seconds": 0.2
+}

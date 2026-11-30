@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "source": "real_desensitized",
+    "captured_at": "2026-11-21T22:50:00+08:00",
+    "tool": "src/peek.py (wechatauto-replica 1.2.10)",
+    "note": "真实群消息结构（含发送者前缀、@ 提及、表情类型）；正文已截断与脱敏",
+    "original_message_count": 12,
+    "kept": 6
+  },
+  "messages": [
+    {
+      "group_id": "room_61f09887@chatroom",
+      "message_id": 1795264900,
+      "shard": "message_0.db",
+      "sort_seq": 1795264900000,
+      "message_type": "文本",
+      "sender_id": "wxid_852c0902",
+      "content": "wxid_852c0902:\n选",
+      "timestamp": null,
+      "timestamp_note": "该版本 get_messages 行内未返回 create_time 以外的时间字段；本例保留原始 sort_seq 作为排序依据，create_time 见字段映射说明",
+      "source_account": "wxid_50d27b40"
+    },
+    {
+      "group_id": "room_61f09887@chatroom",
+      "message_id": 1795264908,
+      "shard": "message_0.db",
+      "sort_seq": 1795264908000,
+      "message_type": "文本",
+      "sender_id": "wxid_852c0902",
+      "content": "wxid_852c0902:\n你是最不能说这话的",
+      "timestamp": null,
+      "timestamp_note": "该版本 get_messages 行内未返回 create_time 以外的时间字段；本例保留原始 sort_seq 作为排序依据，create_time 见字段映射说明",
+      "source_account": "wxid_50d27b40"
+    },
+    {
+      "group_id": "room_61f09887@chatroom",
+      "message_id": 1795265413,
+      "shard": "message_0.db",
+      "sort_seq": 1795265413000,
+      "message_type": "文本",
+      "sender_id": "wxid_852c0902",
+      "content": "wxid_852c0902:\n@成员1",
+      "timestamp": null,
+      "timestamp_note": "该版本 get_messages 行内未返回 create_time 以外的时间字段；本例保留原始 sort_seq 作为排序依据，create_time 见字段映射说明",
+      "source_account": "wxid_50d27b40"
+    },
+    {
+      "group_id": "room_61f09887@chatroom",
+      "message_id": 1795265437,
+      "shard": "message_0.db",
+      "sort_seq": 1795265437000,
+      "message_type": "动画表情",
+      "sender_id": "wxid_0216ef39",
+      "content": "wxid_0216ef39:\n<msg><emoji ... type=\"1\" len=\"38002\" .../></msg>",
+      "timestamp": null,
+      "timestamp_note": "该版本 get_messages 行内未返回 create_time 以外的时间字段；本例保留原始 sort_seq 作为排序依据，create_time 见字段映射说明",
+      "source_account": "wxid_50d27b40"
+    },
+    {
+      "group_id": "room_61f09887@chatroom",
+      "message_id": 1795264932,
+      "shard": "message_0.db",
+      "sort_seq": 1795264932000,
+      "message_type": "文本",
+      "sender_id": "wxid_f625635c",
+      "content": "wxid_f625635c:\n就是",
+      "timestamp": null,
+      "timestamp_note": "该版本 get_messages 行内未返回 create_time 以外的时间字段；本例保留原始 sort_seq 作为排序依据，create_time 见字段映射说明",
+      "source_account": "wxid_50d27b40"
+    }
+  ]
+}

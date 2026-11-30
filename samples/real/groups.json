@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "source": "real_desensitized",
+    "captured_at": "2026-11-21T22:47:00+08:00",
+    "tool": "src/list_chats.py (wechatauto-replica 1.2.10)",
+    "note": "真实会话列表的子集；群名与 wxid 已哈希替换，未保留任何原始标识",
+    "original_session_total": 97
+  },
+  "groups": [
+    {
+      "group_id": "room_61f09887@chatroom",
+      "group_name": "运营群A",
+      "member_count": 6,
+      "unread_at_capture": 183,
+      "type": "group"
+    },
+    {
+      "group_id": "room_8e70db24@chatroom",
+      "group_name": "运营群B",
+      "member_count": null,
+      "unread_at_capture": 0,
+      "type": "group"
+    },
+    {
+      "group_id": "room_9a7decd1@chatroom",
+      "group_name": "运营群C",
+      "member_count": null,
+      "unread_at_capture": 0,
+      "type": "group"
+    },
+    {
+      "group_id": "wxid_f625635c",
+      "group_name": "私聊-同事1",
+      "member_count": null,
+      "unread_at_capture": 0,
+      "type": "private"
+    }
+  ]
+}
