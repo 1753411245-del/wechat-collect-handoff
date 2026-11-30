@@ -72,6 +72,19 @@ python source\collect\desensitize.py ^
 
 首跑只取每群 50 条历史（避免一次拉爆）；之后每次只取增量。
 
+### 4.1 生成周报（可选）
+
+```bat
+copy config\report.example.json config\report.json
+:: 编辑 report.json：operators 填运营人员 wxid，lexicon 填产品/作物领域词
+python source\report\weekly_report.py ^
+    --in data\messages.masked.jsonl --config config\report.json ^
+    --out reports\weekly.md
+```
+
+产出 Markdown，包含：群概览（分层/沉默天数/运营占比）、话题词、未回答问题、建议动作。
+可直接粘进飞书/钉钉文档或转 PDF 发给群负责人。
+
 ## 5. 定时任务（每日采集）
 
 **方式 A：任务计划程序（推荐）**

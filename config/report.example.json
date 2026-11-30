@@ -1,0 +1,14 @@
+{
+  "comment": "周报配置：operators 填运营人员的脱敏 wxid；【强烈建议】维护 lexicon 领域词表，比 n-gram 启发式准得多",
+  "operators": {
+    "*": ["wxid_operator_hash1", "wxid_operator_hash2"]
+  },
+  "group_names": {
+    "room_xxxxxxxx@chatroom": "示例群A"
+  },
+  "lexicon": ["菌剂", "叶面喷施", "苗期用量", "抗重茬", "大棚湿度", "有机肥", "下雨", "多少钱"],
+  "stopwords": ["农资", "老板", "好的", "收到"],
+  "top_n": 15,
+  "unanswered_window": 20,
+  "unanswered_hours": 6
+}

@@ -1,0 +1,14 @@
+{
+  "comment": "示例专用配置：operators 与 demo_messages.jsonl 里的运营账号一致",
+  "operators": {"*": ["wxid_operator_1", "wxid_operator_2"]},
+  "group_names": {
+    "room_demo01@chatroom": "示例群A（活跃）",
+    "room_demo02@chatroom": "示例群B（沉寂）",
+    "room_demo03@chatroom": "示例群C（新群）"
+  },
+  "lexicon": ["菌剂", "叶面喷施", "苗期用量", "抗重茬", "大棚湿度", "有机肥", "下雨", "多少钱"],
+  "stopwords": [],
+  "top_n": 12,
+  "unanswered_window": 20,
+  "unanswered_hours": 6
+}

@@ -91,7 +91,7 @@ row = db.get_messages(chat, limit=20)[-1]
 |---|---|---|
 | P0 | 采集器落地：实机跑通 `collect_groups` + `collect_messages`，每日定时 | 连续 3 天，每天增量正确、无重复 |
 | P1 | 入库与脱敏管道：masked.jsonl → DB，含 `source_account_id`/`group_id` 隔离 | 抽样核对 20 条，脱敏后无 wxid |
-| P2 | 指标体系：日活/发言人数、话题词频、沉默天数、未答问题识别 | 输出一份真实群周报 |
+| P2 | 指标体系：日活/发言人数、话题词频、沉默天数、未答问题识别 | 输出一份真实群周报（可直接用 `source/report/weekly_report.py`） |
 | P3 | 策略引擎：群分层 + 运营建议模板（规则优先，模型增强） | 生成 3 类群的差异化建议并被负责人采纳 |
 | P4 | 闭环：负责人反馈（有用/没用）→ 策略权重调整 | 反馈可回流、可统计 |
 | P5（可选） | 本地只读 HTTP API（`API.md` 第 3 节） | 仅供内网，绑定 127.0.0.1 + token |
@@ -117,7 +117,7 @@ row = db.get_messages(chat, limit=20)[-1]
 | `ingest/loader` | JSONL → DB，幂等（`(group_id, shard, message_id)` 唯一键） |
 | `normalize/wechat` | 前缀剥离、@ 解析、类型归一化（中文名 → 枚举） |
 | `metrics/group` | 活跃度、沉默天数、发言分布 |
-| `metrics/topic` | 关键词/短语频次（可用 jieba 或模型） |
+| `metrics/topic` | **已给最小实现**：`source/report/weekly_report.py`（lexicon 模式推荐；n-gram 仅兜底） |
 | `strategy/rules` | 群分层规则 + 策略模板 |
 | `content/generator` | 课程/活动/话术生成（模型 + 模板约束） |
 | `assign/feedback` | 群 → 负责人，反馈采集与权重 |

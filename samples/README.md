@@ -53,3 +53,20 @@
 脱敏后的标识仍然以 `wxid_` 开头（形如 `wxid_852c0902`），后缀是 **8 位十六进制哈希**。
 自动化扫描器会命中这些字符串，属预期行为；可通过
 `grep -oE "wxid_[0-9a-f]{8}"` 确认它们全部是哈希形态，而非真实账号 id。
+
+## samples/report/
+
+| 文件 | 性质 | 说明 |
+|---|---|---|
+| `demo_messages.jsonl` | **构造** | 253 条演示消息（3 群：活跃/沉寂/新群） |
+| `demo_config.json` | **构造** | 示例专用配置（operators 与 demo 数据一致） |
+| `weekly_report_example.md` | **构造输出** | 由 `source/report/weekly_report.py` 生成 |
+
+生成方式（可复现）：
+
+```bash
+python source/report/weekly_report.py \
+  --in samples/report/demo_messages.jsonl \
+  --config samples/report/demo_config.json \
+  --out /tmp/weekly.md
+```
